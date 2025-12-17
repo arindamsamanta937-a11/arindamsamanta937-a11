@@ -5,11 +5,15 @@
 <img align="right" alt="coding" width="400" src="https://i.redd.it/n8agw6z2smyb1.gif">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=arindamsamanta937-a11&label=Profile%20views&color=0e75b6&style=flat" alt="arindamsamanta937-a11" /> </p>
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=arindamsamanta937-a11&label=Profile%20views&color=0e75b6&style=flat" alt="arindamsamanta937-a11" /> </p>
+
 - 🔭 I’m currently working on **TRAVEL GUIDE WITH AI PROJECT**
 
 - 🌱 I’m currently learning **DBMS,DSA,COMPUTER ARCHITECTURE,ARTIFICIAL INTELLIGENCE,MACHINE LEARNING**
 
 - 👯 I’m looking to collaborate on **RESUME ANALYSER**
+
+- 💬 Ask me about **PYTHON**
 
 - 📫 How to reach me **arindamsamanta937@gmail.com**
 
@@ -28,19 +32,3 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arindamsamanta937-a11&show_icons=true&locale=en" alt="arindamsamanta937-a11" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arindamsamanta937-a11&" alt="arindamsamanta937-a11" /></p>
-## Hi there 👋
-
-<!--
-**arindamsamanta937-a11/arindamsamanta937-a11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
