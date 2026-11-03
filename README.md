@@ -1,34 +1,79 @@
-![logo](https://github.com/arindamsamanta937-a11/arindamsamanta937-a11/blob/main/ChatGPT%20Image%20Dec%2017%2C%202025%2C%2005_56_43%20AM.png)
-<h1 align="center">Hi 👋, I'm Arindam samanta</h1>
-<h3 align="center">A passionate software developer from India</h3>
+<h1 align="center">Hi 👋, I'm Arindam Samanta</h1>
 
-<img align="right" alt="coding" width="400" src="https://i.redd.it/n8agw6z2smyb1.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arindamsamanta937-a11&label=Profile%20views&color=0e75b6&style=flat" alt="arindamsamanta937-a11" /> </p>
+<h3 align="center">MCA Graduate 2026 | Python Developer | AI & Machine Learning Enthusiast</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=arindamsamanta937-a11&label=Profile%20views&color=0e75b6&style=flat" alt="arindamsamanta937-a11" /> </p>
-
-- 🔭 I’m currently working on **TRAVEL GUIDE WITH AI PROJECT**
-
-- 🌱 I’m currently learning **DBMS,DSA,COMPUTER ARCHITECTURE,ARTIFICIAL INTELLIGENCE,MACHINE LEARNING**
-
-- 👯 I’m looking to collaborate on **RESUME ANALYSER**
-
-- 💬 Ask me about **PYTHON**
-
-- 📫 How to reach me **arindamsamanta937@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/arindam samanta" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arindam samanta" height="30" width="40" /></a>
-<a href="https://fb.com/arindam samanta" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="arindam samanta" height="30" width="40" /></a>
-<a href="https://instagram.com/__iiconic____18__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="__iiconic____18__" height="30" width="40" /></a>
+<p align="center">
+  📍 Kolkata, India &nbsp;•&nbsp; 🎓 Master of Computer Applications &nbsp;•&nbsp; 💼 Open to opportunities
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/arindam-samanta-0b5888332">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:arindamsamanta937@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arindamsamanta937-a11&show_icons=true&locale=en&layout=compact" alt="arindamsamanta937-a11" /></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=arindamsamanta937-a11&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arindamsamanta937-a11&show_icons=true&locale=en" alt="arindamsamanta937-a11" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arindamsamanta937-a11&" alt="arindamsamanta937-a11" /></p>
+## 👨‍💻 About Me
+
+I am a software developer who enjoys solving problems with Python and building intelligent applications. I am strengthening my foundation in data structures, databases and machine learning, and I am looking for opportunities to grow as a developer.
+
+---
+
+## 🚀 What I'm Up To
+
+| | |
+|---|---|
+| 🔭 **Currently building** | Travel Guide with AI |
+| 🌱 **Currently learning** | DSA, DBMS, Computer Architecture, AI and Machine Learning |
+| 👯 **Looking to collaborate on** | Resume Analyser (Python) |
+| 💬 **Ask me about** | Python |
+
+---
+
+## 🛠 Skills
+
+**Programming**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Web**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Databases**
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![DBMS](https://img.shields.io/badge/DBMS-2C3E50?style=for-the-badge)
+
+**Core CS and AI**
+
+![Computer Organization and Architecture](https://img.shields.io/badge/Computer%20Organization%20%26%20Architecture-34495E?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-8E44AD?style=for-the-badge)
+
+---
+
+## 📌 Featured Projects
+
+| Project | Description |
+|---|---|
+| 🧭 [**Travel Guide AI**](https://github.com/arindamsamanta937-a11/travel-guide-ai) | AI-powered travel guide application *(add one line on what you built or improved)* |
+| 📄 **Resume Analyser** | Python tool to analyse resumes *(coming soon)* |
+| 🧠 **DSA Solutions** | Python solutions to LeetCode and HackerRank problems *(add repo link)* |
+
+---
+
+<p align="center">
+  <i>⭐ Thanks for visiting my profile. Let's connect and build something great!</i>
+</p>
